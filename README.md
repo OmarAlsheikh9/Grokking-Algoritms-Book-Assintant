@@ -8,11 +8,13 @@ An AI-powered chatbot that answers questions from the **Grokking Algorithms** bo
 ![DaisyUI](https://img.shields.io/badge/DaisyUI-4-yellow)
 ![n8n](https://img.shields.io/badge/n8n-Workflow-orange)
 ![Groq](https://img.shields.io/badge/Groq-LLaMA3-green)
+![Netlify](https://img.shields.io/badge/Deployed-Netlify-00C7B7?logo=netlify)
 
 ---
 
-## 🚀 Deploy
-https://grokking-algorithms-book-assintant.netlify.app/
+## 🚀 Live Demo
+
+🌐 **[grokking-algorithms-book-assintant.netlify.app](https://grokking-algorithms-book-assintant.netlify.app/)**
 
 > Type any question about algorithms — binary search, recursion, sorting, hash tables — and get an instant AI-powered answer from the book!
 
@@ -161,14 +163,16 @@ faq-bot-pro/
 - [ ] Support for multiple books
 - [ ] Save chat history
 - [ ] Voice input support
-- [ ] Deploy to Vercel or Netlify
+- [x] Deploy to Netlify ✅
 
 ---
 
 ## 👨‍💻 Author
 
-**Omar El-Sheikh**
-Built as part of an Advanced AI course assignment.
+**Omar Alsheikh**
+
+- 🌐 Live project: [grokking-algorithms-book-assintant.netlify.app](https://grokking-algorithms-book-assintant.netlify.app/)
+- Built as part of an Advanced AI course assignment.
 
 ---
 
